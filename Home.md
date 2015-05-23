@@ -1,4 +1,4 @@
-Welcome to the ProjectTemplate wiki!
+# Starting MongoDB
 
 In order to run the project, the server must have MongoDB running. 
 
